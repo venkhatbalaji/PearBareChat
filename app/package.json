@@ -1,0 +1,37 @@
+{
+  "name": "pearbare",
+  "version": "0.3.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "bundle": "./script/bundle_worklet.sh",
+    "android": "npm run bundle && expo run:android",
+    "ios": "npm run bundle && expo run:ios",
+    "web": "expo start --web",
+    "barelog": "adb logcat '*:S bare:*'"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "@reduxjs/toolkit": "^2.11.2",
+    "b4a": "1.6.7",
+    "bare-events": "^2.5.4",
+    "bare-rpc": "^0.1.4",
+    "events": "^3.3.0",
+    "expo": "~54.0.0",
+    "expo-build-properties": "~1.0.10",
+    "expo-status-bar": "~3.0.9",
+    "hypercore-crypto": "3.4.2",
+    "hyperswarm": "4.8.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-bare-kit": "0.4.6",
+    "react-native-web": "^0.21.0",
+    "react-redux": "^9.2.0",
+    "tiny-emitter": "2.1.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "bare-pack": "1.1.5"
+  }
+}
